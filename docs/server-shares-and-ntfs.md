@@ -19,4 +19,4 @@ To follow least-privilege best practices and prevent users from browsing or modi
   * `Administrators` — `Full control` (*This folder, subfolders and files*)
   * `Authenticated Users` — Scoped to **This folder only** with `Create folder / append data` (plus `List folder / read data` and `Traverse folder / execute file`), allowing Windows to automatically generate each user's `%username%` directory on first logon while `CREATOR OWNER` grants full ownership exclusively to that user on their own folder.
 
-![NTFS Root Permissions for UsersFolders$](screenshots/03-ntfs-root-permissions.png)
+![NTFS Root Permissions for UsersFolders$](../screenshots/03-ntfs-root-permissions.png)
