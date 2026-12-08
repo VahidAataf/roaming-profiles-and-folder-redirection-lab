@@ -44,8 +44,7 @@ The following folders were configured:
 ![Redirected Documents Location on Windows 10](../screenshots/02-client-folder-location.png)
 
 ![Server-Side Redirected User Folders](../screenshots/06-server-user-folders.png)
-
-![Client RSoP Report Verification](../docs/gpu_result-report.html) 
+[`../docs/gpu_result-report.html`](../docs/gpu_result-report.html) 
 ![Client RSoP Report Verification](../screenshots/07-client-gpresult-report.png)
 
 ## 4. Troubleshooting Notes
