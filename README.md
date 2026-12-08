@@ -7,7 +7,7 @@ A hands-on Windows Server Active Directory lab extending the **AvaTech** (`Serve
 * **Hypervisor:** VMware Workstation
 * **Domain:** `ServerLab.local`
 * **Domain Controller / File Server:** Windows Server 2019 (`ServerLab2026DC`)
-* **Domain Clients:** Windows 10 Enterprise/Pro workstations (`Windows 10 x64`, `Windows 10 Child1`)
+* **Domain Clients:** Windows 10 Enterprise/Pro workstations (`Windows 10 Child1`, `Windows 10 Child2`)
 * **Tools Used:** Server Manager (`File and Storage Services > Shares`), Active Directory Users and Computers (`dsa.msc`), Group Policy Management (`gpmc.msc`), `gpupdate /force`, `gpresult /h`, and Windows Event Viewer
 
 ## Key Objectives Implemented
